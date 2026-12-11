@@ -36,6 +36,10 @@ yarn-error.log*
 # vercel
 .vercel
 
+# local data cache & uploads (stored in Supabase cloud in production)
+/data/
+/public/uploads/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
